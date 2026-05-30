@@ -1,0 +1,11 @@
+artifact_location: file:C:/Users/anads/OneDrive/Documentos/Curso AX Academy LG/Ax
+  Academy Conteúdos/Desafio Data Mining/desafio01/mlruns/364627219929289775/models/m-97e8252ff67a4979982f25bb7df108d5/artifacts
+creation_timestamp: 1780106945394
+experiment_id: '364627219929289775'
+last_updated_timestamp: 1780106968614
+model_id: m-97e8252ff67a4979982f25bb7df108d5
+model_type: null
+name: model
+source_run_id: bdc03b41675347158f4940c50387f5d0
+status: 2
+status_message: null

@@ -1,0 +1,24 @@
+artifact_path: "file:C:/Users/anads/OneDrive/Documentos/Curso AX Academy LG/Ax Academy\
+  \ Conte\xFAdos/Desafio Data Mining/desafio01/mlruns/364627219929289775/models/m-97e8252ff67a4979982f25bb7df108d5/artifacts"
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.13.7
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+    skops_trusted_types: null
+mlflow_version: 3.12.0
+model_id: m-97e8252ff67a4979982f25bb7df108d5
+model_size_bytes: 12926
+model_uuid: m-97e8252ff67a4979982f25bb7df108d5
+prompts: null
+run_id: bdc03b41675347158f4940c50387f5d0
+utc_time_created: '2026-05-30 02:09:05.471175'

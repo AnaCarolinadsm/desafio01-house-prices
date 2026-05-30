@@ -1,0 +1,18 @@
+creation_timestamp: 1780106885542
+current_stage: None
+deployment_job_state: null
+description: null
+last_updated_timestamp: 1780106885542
+model_id: null
+name: previsor_imoveis
+run_id: f6434a373186454899e8363d68cd16cb
+run_link: null
+source: file:C:/Users/anads/OneDrive/Documentos/Curso AX Academy LG/Ax Academy Conteúdos/Desafio
+  Data Mining/desafio01/mlruns/364627219929289775/f6434a373186454899e8363d68cd16cb/artifacts/model
+status: READY
+status_message: null
+storage_location: file:C:/Users/anads/OneDrive/Documentos/Curso AX Academy LG/Ax Academy
+  Conteúdos/Desafio Data Mining/desafio01/mlruns/364627219929289775/f6434a373186454899e8363d68cd16cb/artifacts/model
+user_id: null
+version: 3
+workspace: default

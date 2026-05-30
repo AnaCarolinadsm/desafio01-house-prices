@@ -1,0 +1,15 @@
+artifact_uri: file:C:/Users/anads/OneDrive/Documentos/Curso AX Academy LG/Ax Academy
+  Conteúdos/Desafio Data Mining/desafio01/mlruns/364627219929289775/76c6e5184b384d9bbca1b36c65a2ae56/artifacts
+end_time: 1780107045104
+entry_point_name: ''
+experiment_id: '364627219929289775'
+lifecycle_stage: active
+run_id: 76c6e5184b384d9bbca1b36c65a2ae56
+run_name: RandomForest_tuned
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1780107002357
+status: 3
+tags: []
+user_id: anads
